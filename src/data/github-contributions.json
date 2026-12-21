@@ -1,43 +1,8 @@
 {
   "username": "dunkeln",
-  "totalContributions": 1962,
-  "generatedAt": "2026-12-19T20:45:09.073Z",
+  "totalContributions": 1984,
+  "generatedAt": "2026-12-21T03:21:44.628Z",
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 2,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-15",
-      "count": 5,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-17",
-      "count": 3,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-18",
-      "count": 2,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-19",
-      "count": 4,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-20",
-      "count": 1,
-      "level": "FIRST_QUARTILE"
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1850,13 +1815,23 @@
     },
     {
       "date": "2026-12-18",
-      "count": 25,
-      "level": "FIRST_QUARTILE"
+      "count": 35,
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-12-19",
-      "count": 5,
+      "count": 10,
       "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 24,
+      "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0,
+      "level": "NONE"
     }
   ]
 }
